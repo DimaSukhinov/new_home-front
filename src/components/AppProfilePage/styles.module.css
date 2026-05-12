@@ -1,0 +1,58 @@
+.personalWrapper {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 210px;
+}
+
+.personalNameBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 25px;
+}
+
+.personalNameWrapper {
+  display: flex;
+  gap: 25px;
+}
+
+.personalContactsBlock {
+  display: flex;
+  gap: 25px;
+}
+
+.personalAgreement {
+  display: flex;
+  gap: 18px;
+}
+
+.passwordWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.passwordInputBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.favoritesFlats {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.favouritesHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.profileObjectsFlats {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}

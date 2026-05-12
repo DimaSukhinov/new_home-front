@@ -1,0 +1,115 @@
+.container {
+  display: flex;
+  gap: 12px;
+  padding: 15px;
+  background-color: #ffffff;
+  border-radius: 15px;
+}
+
+.container:hover {
+  cursor: pointer;
+}
+
+.container img {
+  border-radius: 15px;
+}
+
+.descriptionWrapper {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.descriptionBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.descriptionContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.flatDescription {
+  max-width: 400px;
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.metro {
+  display: flex;
+  gap: 5px;
+}
+
+.sellerBlock {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.title {
+  display: flex;
+  gap: 20px;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.priceBlock {
+  display: flex;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.iconsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.iconWrapper {
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+  background-color: #e7eef3;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.iconWrapper svg {
+  width: 17px;
+  height: 17px;
+}
+
+.iconWrapper:hover svg {
+  color: #1677FF;
+}
+
+.phoneModalWrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+}
+
+.phoneInfoWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.phoneFooterWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.phoneButtonsWrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}

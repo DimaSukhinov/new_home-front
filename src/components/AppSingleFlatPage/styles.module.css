@@ -1,0 +1,160 @@
+.container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.block {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 20px;
+  gap: 20px;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.wrapper2 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.priceBlockWrapper {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 20px;
+  gap: 10px;
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.shareWrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.shareBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.shareBlock svg {
+  width: 20px;
+  height: 20px;
+}
+
+.shareBlock:hover {
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.descriptionBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.smallDescription {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.aboutWrapper {
+  display: flex;
+  gap: 30px;
+}
+
+.aboutBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.aboutItem {
+  display: flex;
+  justify-content: space-between;
+}
+
+.dots {
+  flex: 1;
+  border-bottom: 1px dashed #ccc;
+  margin: 0 8px;
+  position: relative;
+  top: -3px;
+}
+
+.facilitiesWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.FacilitiesEl {
+  /*width: 100%;*/
+}
+
+.mainInfoElWrapper {
+  display: flex;
+  justify-content: space-around;
+}
+
+.mainInfoElBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.mainInfoLocationWrapper {
+  display: flex;
+  justify-content: space-between;
+}
+
+.mainInfoLocation {
+  display: flex;
+  flex-direction: column;
+}
+
+.metro {
+  display: flex;
+  gap: 5px;
+}
+
+.mediaWrapper {
+  max-width: 808px;
+}
+
+.mediaWrapper img {
+  object-fit: contain;
+}
+
+.complaintWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.complaintWrapper button {
+  color: #1677FF;
+}

@@ -1,0 +1,11 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.flatCards {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}

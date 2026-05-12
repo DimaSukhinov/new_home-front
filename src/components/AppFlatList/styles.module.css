@@ -1,0 +1,6 @@
+.flatsHeader {
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+  align-items: flex-start;
+}

@@ -1,0 +1,56 @@
+.postWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 800px;
+}
+
+.postWrapper img {
+  border-radius: 15px;
+}
+
+.postHeader {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.headerBlock {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.headerItem .headerOption {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.headerItem {
+  color: #738295;
+}
+
+.headerOption:hover {
+  cursor: pointer;
+  color: #1677FF;
+  opacity: .6;
+}
+
+.postTitle {
+  font-size: 33px;
+}
+
+.postPublishDate {
+  color: #738295;
+}
+
+.postContent {
+  font-size: 18px;
+}
+
+.postFooter {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 30px;
+}

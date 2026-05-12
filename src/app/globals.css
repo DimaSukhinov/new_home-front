@@ -1,0 +1,42 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.main {
+  flex: 1;
+  width: 100%;
+  background-color: #f4f4f4;
+}
+
+.main__content {
+  margin: 0 auto;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+.main__content__width {
+  max-width: 1200px;
+  padding: 20px 0;
+}
+
+.ant-steps {
+  width: unset;
+}
+
+.ant-drawer-content-wrapper {
+  box-shadow: none !important;
+}

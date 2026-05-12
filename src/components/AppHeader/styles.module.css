@@ -1,0 +1,48 @@
+.container {
+  border-bottom: 1px solid #e4e4e4;
+}
+
+.container img {
+  object-fit: fill;
+}
+
+.wrapper {
+  margin: 0 auto;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 67px;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 90px;
+}
+
+.utilities {
+  display: flex;
+  gap: 30px;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.icons svg {
+  width: 19px;
+  height: 19px;
+}
+
+.icons svg:hover {
+  cursor: pointer;
+  color: #1677FF;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+}

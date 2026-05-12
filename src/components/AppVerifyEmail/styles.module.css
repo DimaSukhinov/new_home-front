@@ -1,0 +1,21 @@
+.verifyWrapper {
+  max-width: 400px;
+  margin: 100px auto;
+}
+
+.logo {
+  color: #1890ff;
+  font-size: 24px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.logo:hover {
+  cursor: pointer;
+  opacity: .6;
+}
+
+.verifyTitle {
+  text-align: center;
+  margin-bottom: 24px;
+}

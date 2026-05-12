@@ -1,0 +1,76 @@
+.pageWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.processStepsBlockTitle {
+  font-size: 27px;
+  margin-bottom: 25px;
+}
+
+.processStepsWrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 колонки */
+  grid-template-rows: repeat(2, 1fr);    /* 2 строки */
+  gap: 20px;                             /* расстояние между элементами */
+  width: 100%;
+}
+
+.processStepsCard {
+  background-color: #ffffff;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 100%;                      /* одинаковая высота */
+  width: 100%;                           /* одинаковая ширина */
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.processStepsCardLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.stepTitle {
+  font-size: 21px;
+}
+
+.stepDescription {
+  font-size: 15px;
+}
+
+.stepIndex {
+  font-size: 130px;
+  font-weight: bold;
+  color: #f4f5f6;
+}
+
+.bannerWrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: #ffffff;
+  border-radius: 15px;
+}
+
+.bannerLeft {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 30px;
+}
+
+.bannerTitle {
+  font-size: 40px;
+  font-weight: 500;
+}
+
+.bannerDescription {
+  font-size: 19px;
+  color: #a0a1a3;
+}

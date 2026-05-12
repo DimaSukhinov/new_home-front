@@ -1,0 +1,36 @@
+.regContainer {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.regWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 400px;
+}
+
+.regForm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo {
+  color: #1890ff;
+  font-size: 24px;
+  margin-bottom: 22px;
+}
+
+.logo:hover {
+  cursor: pointer;
+  opacity: .6;
+}
+
+.regTitle {
+  font-size: 20px;
+  margin-bottom: 24px;
+  color: rgba(0, 0, 0, 0.85);
+}
+

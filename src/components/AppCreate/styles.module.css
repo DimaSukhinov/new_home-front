@@ -1,0 +1,60 @@
+.stepsContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.stepsWrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.stepsContent {
+  background-color: #ffffff;
+  border-radius: 15px;
+  border: 1px dashed #dddddd;
+  padding: 30px;
+  width: 800px;
+}
+
+.locationWrapper {
+
+}
+
+.locationInputs {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-bottom: 25px;
+}
+
+.createParamsWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.createParamsLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.buttonSelectGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.createParamsBlock {
+  display: flex;
+  justify-content: flex-start;
+  gap: 40px;
+}
+
+.createParamsTitle {
+  margin-left: 2px;
+  margin-bottom: 8px;
+}

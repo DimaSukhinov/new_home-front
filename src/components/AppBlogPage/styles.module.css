@@ -1,0 +1,167 @@
+.singlePostWrapper {
+  display: flex;
+  flex-direction: column;
+  background-color: #e7eef3;
+  border-radius: 15px;
+  width: 276px;
+  cursor: pointer;
+}
+
+.singlePostWrapper:hover {
+  opacity: .9;
+}
+
+.singlePostWrapper img {
+  border-radius: 15px 15px 0 0;
+}
+
+.singlePostData {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px;
+}
+
+.singlePostTheme {
+  display: flex;
+  background-color: #ffffff;
+  padding: 3px 6px;
+  border-radius: 15px;
+  font-size: 14px;
+}
+
+.singlePostTitle {
+  font-size: 20px;
+}
+
+.singlePostFooter {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: flex-end;
+}
+
+.singlePostSave {
+  background-color: #ffffff;
+  padding: 7px;
+  border-radius: 6px;
+  margin-top: 25px;
+}
+
+.singlePostSave:hover {
+  opacity: .7;
+}
+
+.aboutSectionWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.aboutSectionDescription {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  color: #738295;
+  font-size: 17px;
+}
+
+.aboutSectionTitle {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.blogsBlockContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.blogsBlockHeader {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.blockTitle {
+  font-size: 22px;
+}
+
+.seeAll {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #1890ff;
+}
+
+.seeAll:hover {
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.blogsBlockPosts {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.tabWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.mailingWrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: #373737;
+  padding: 30px;
+  color: #ffffff;
+  border-radius: 15px;
+}
+
+.mailingTitle {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.mailingSubtitle {
+  font-size: 16px;
+}
+
+.mailingLeft {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+}
+
+.mailingLeft svg {
+  width: 55px;
+  height: 55px;
+}
+
+.mailingRight {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+}
+
+.mailingRight input {
+  width: 270px;
+}
+
+.postsWrapper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}

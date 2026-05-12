@@ -1,0 +1,37 @@
+.loginWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.logo {
+  color: #1890ff;
+  font-size: 24px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logo:hover {
+  cursor: pointer;
+  opacity: .6;
+}
+
+.loginForm {
+  max-width: 360px;
+}
+
+.loginTitle {
+  font-size: 27px;
+  margin-bottom: 20px;
+}
+
+.forgotPass {
+  text-align: end;
+  margin-bottom: 14px;
+}
+
+.regNow {
+  color: #1677FF;
+}
